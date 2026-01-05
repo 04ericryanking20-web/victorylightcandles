@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Victory Light Candles — Hand-Poured Calm</title>
+  <meta name="description" content="Victory Light Candles — hand-poured, peaceful, and scenic-inspired scents. Bring calm home."/>
+  <link rel="preload" href="assets/logo.svg" as="image" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml"/>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container">
+      <a class="brand" href="#top">
+        <img src="assets/logo.svg" alt="Victory Light Candles logo" width="28" height="28"/>
+        <span>Victory Light Candles</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="site-nav" data-open="false">
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#testimonials">Love</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-label="Hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1>Hand‑Poured Calm</h1>
+        <p>Peaceful, scenic-inspired candles that turn any room into a sanctuary.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#products">Shop Featured</a>
+          <a class="btn ghost" href="#about">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="flame"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="split">
+        <div>
+          <h2>About Victory Light</h2>
+          <p>Born outdoors. Inspired by quiet trails, golden sunsets, and the hush of pine. Each candle is small‑batch, vegan, and poured with coconut soy wax for a clean, even burn.</p>
+          <ul class="checks">
+            <li>✔ Clean coconut–soy wax</li>
+            <li>✔ Phthalate‑free fragrances</li>
+            <li>✔ Recyclable packaging</li>
+          </ul>
+        </div>
+        <div class="card stat">
+          <p class="stat-num">40+ hrs</p>
+          <p class="muted">Average burn time per 8oz candle</p>
+          <p class="stat-num">3–5 days</p>
+          <p class="muted">Typical hand‑off after ordering</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" class="section products">
+    <div class="container">
+      <h2>Featured Scents</h2>
+      <div class="grid">
+        <article class="product">
+          <h3>Trailhead Cedar</h3>
+          <p class="muted">Cedar • Moss • Amber</p>
+          <p>Crisp morning air over fresh cedar and soft moss.</p>
+          <div class="price-row">
+            <span class="price">$18</span>
+            <button class="btn small" data-add="Trailhead Cedar">Add</button>
+          </div>
+        </article>
+        <article class="product">
+          <h3>Golden Dusk</h3>
+          <p class="muted">Vanilla • Sandalwood • Bergamot</p>
+          <p>Warm, sun‑soaked sweetness with a gentle citrus lift.</p>
+          <div class="price-row">
+            <span class="price">$18</span>
+            <button class="btn small" data-add="Golden Dusk">Add</button>
+          </div>
+        </article>
+        <article class="product">
+          <h3>Lake Whisper</h3>
+          <p class="muted">Ozonic • Lavender • Driftwood</p>
+          <p>Quiet shoreline breezes and clean, dreamy florals.</p>
+          <div class="price-row">
+            <span class="price">$18</span>
+            <button class="btn small" data-add="Lake Whisper">Add</button>
+          </div>
+        </article>
+      </div>
+      <div class="cart" aria-live="polite" aria-atomic="true">
+        <div class="cart-line">
+          <strong>Cart:</strong>
+          <span id="cart-items">Empty</span>
+        </div>
+        <a class="btn secondary" id="checkout-btn" href="#contact">Checkout</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="section testimonials">
+    <div class="container">
+      <h2>Loved by Calm‑Seekers</h2>
+      <div class="quotes">
+        <blockquote>
+          “The softest scent throw — my living room feels like a spa.”
+          <cite>— Jamie R.</cite>
+        </blockquote>
+        <blockquote>
+          “Finally a candle that smells like the outdoors without being overpowering.”
+          <cite>— Rafael M.</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2>Say Hello</h2>
+      <p class="muted">Questions, wholesale, or custom pours? Send a note.</p>
+      <form id="contact-form" action="mailto:hello@victorylight.example" method="post" enctype="text/plain">
+        <div class="form-grid">
+          <label>
+            <span>Name</span>
+            <input required type="text" name="name" placeholder="Your name"/>
+          </label>
+          <label>
+            <span>Email</span>
+            <input required type="email" name="email" placeholder="you@example.com"/>
+          </label>
+          <label class="full">
+            <span>Message</span>
+            <textarea required name="message" rows="4" placeholder="How can we help?"></textarea>
+          </label>
+        </div>
+        <button class="btn primary" type="submit">Send</button>
+      </form>
+      <p class="tiny muted">This demo uses <code>mailto:</code>. For a real form, connect to a service like Netlify Forms or Formspree.</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Victory Light Candles • Hand‑Poured Calm</p>
+      <a href="#top" class="to-top" aria-label="Back to top">↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
